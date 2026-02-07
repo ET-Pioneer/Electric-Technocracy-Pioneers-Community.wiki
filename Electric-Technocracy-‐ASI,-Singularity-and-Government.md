@@ -73,6 +73,8 @@ The ultimate goal of ET is the creation of a stable, peaceful, and technological
 * **Liquid Democracy:** A form of democratic control whereby an electorate has the option of vesting voting power in delegates.
 * **Technological Utopianism:** The belief that advances in science and technology will eventually bring about a utopia.
 
+![Electric Technocracy, UBI](https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/images/infographic/ELECTRIC%20TECHNOCRACY%20-%20A%20NEW%20ERA%20OF%20GOVERNANCE%20-%20PROSPERITY)
+
 ---
 # Categorized and Labeled Links
 
