@@ -114,9 +114,9 @@
 
 # 🛠 Tools & Utilities
 - [[Glossary]]
-- [FAQ] (https://worldsold.wixsite.com/world-sold/en/faq)]
 - [[Templates]]
-- [Index of All Pages] (https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/dir.html)
+- [FAQ](https://worldsold.wixsite.com/world-sold/en/faq)
+- [Index of All Pages](https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/dir.html)
 
 ---
 
