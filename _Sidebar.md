@@ -1,5 +1,5 @@
 ## 🔍 Special Search
-[Öffne die Spezialsuche](https://cse.google.com/cse?cx=86021a982e3a14848#gsc.tab=0)
+[Search](https://cse.google.com/cse?cx=86021a982e3a14848#gsc.tab=0)
 
 ---
 
