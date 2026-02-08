@@ -1,8 +1,9 @@
 # 🔍 Suche im Wiki
 
 <!-- Google Programmable Search Engine -->
-<script async src="https://cse.google.com/cse.js?cx=86021a982e3a14848"></script>
-<div class="gcse-searchbox-only"></div>
+<form action="https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/wiki" method="get">
+  <input type="text" name="query" placeholder="Wiki durchsuchen…">
+</form>
 
 ---
 
