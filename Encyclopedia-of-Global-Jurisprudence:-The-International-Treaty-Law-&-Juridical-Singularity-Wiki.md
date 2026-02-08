@@ -35,8 +35,6 @@ The concept of **Juridical Singularity** represents the most significant shift i
 3.  **Technological Integration:** The Juridical Singularity ensures that the law is no longer a reactive force but a foundational code that aligns global governance with the exponential growth of machine intelligence and automation.
 4.  **Post-National Order:** The framework guides the evolution of the **Electric Technocracy**, where traditional politics are replaced by direct digital democracy and automated administrative justice.
 
-
-
 ## 5. Editorial Standards and Governance
 To maintain the highest level of scholarly integrity, the Wiki adheres to a strict governance model:
 
@@ -48,8 +46,6 @@ To maintain the highest level of scholarly integrity, the Wiki adheres to a stri
 In alignment with the principles of universal access to knowledge and the elimination of informational scarcity, all content within the International Treaty Law Wiki is released under the **CC0 1.0 Universal Public Domain Dedication**. This ensures that the foundational laws of the new era are available to all humanity without restriction.
 
 ---
-
-```markdown
 # Categorized and Labeled Links
 
 Below is an organized list of the provided links, categorized by theme. Each category groups related links, and each link is labeled with a brief English description based on its apparent purpose or content from the context. Links are sorted logically within categories. Duplicates or mirrored sites are noted but listed once where appropriate.
@@ -171,4 +167,3 @@ Below is an organized list of the provided links, categorized by theme. Each cat
 - **Specialized Search Engine GSE**: https://cse.google.com/cse?cx=86021a982e3a14848 - Custom Google search engine.
 - **Wikipedia Kreuzbergkaserne (German)**: https://de.m.wikipedia.org/wiki/Kreuzbergkaserne_Zweibr%C3%BCcken - German Wikipedia page on Kreuzbergkaserne.
 - **Wikipedia Kreuzbergkaserne (English)**: https://en.wikipedia.org/wiki/Kreuzbergkaserne_Zweibr%C3%BCcken - English Wikipedia page on Kreuzbergkaserne.
-```
