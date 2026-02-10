@@ -1,12 +1,15 @@
 # 🌐 Electric Technocracy Pioneers Community Headquarter
 
-<div align="center" style="width:250px; height:250px; border-radius:50%; overflow:hidden;">
+<div align="center">
   <img 
     src="https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/et-pioneers.png"
     width="250"
+    style="clip-path: circle(50% at 50% 50%);"
     alt="Electric Technocracy Pioneers Community"
   />
 </div>
+
+
 ---
 
 ## 📑 Navigation & Quick Links
