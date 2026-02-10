@@ -49,7 +49,15 @@ The platform hosts openly licensed documents, papers, wiki articles, encyclopedi
 
 ## ⚖️ SINGULARITY IN NATIONAL AND INTERNATIONAL LAW
 
-[![Juridical Singularity](https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/judicial_singularity.jpg)](https://world.rf.gd)
+<div align="center">
+  <a href="https://world.rf.gd">
+    <img 
+      src="https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/judicial_singularity.jpg"
+      width="300"
+      alt="Juridical Singularity"
+    />
+  </a>
+</div>
 
 The **Judicial Singularity** is the legal foundation of the Technological Singularity. It represents the singular act of international law that enables a global restart of the legal system. 
 * **World Succession Deed 1400/98:** The irreversible legal reality that serves as the catalyst for global succession.
@@ -59,7 +67,15 @@ The **Judicial Singularity** is the legal foundation of the Technological Singul
 
 ## 📚 International Treaty Law WIKI
 
-[![International Treaty Law WIKI](https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/ilawsociallogo.jpg)](https://wiki.free.nf/)
+<div align="center">
+  <a href="https://wiki.free.nf/">
+    <img 
+      src="https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/ilawsociallogo.jpg"
+      width="300"
+      alt="International Treaty Law WIKI"
+    />
+  </a>
+</div>
 
 The **International Treaty Law WIKI** is the scholarly encyclopedia for the Juridical Singularity. It serves as a central knowledge base for legal experts and researchers to document the evolution of international law towards a post-state era. It provides deep insights into the mechanisms of state succession and multilateral treaty structures.
 
