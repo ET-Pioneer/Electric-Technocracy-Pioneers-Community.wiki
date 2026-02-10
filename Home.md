@@ -6,11 +6,34 @@
     width="250"
     style="
       border-radius: 50%;
-      box-shadow: 0 0 25px rgba(0, 200, 255, 0.8);
+      animation: pulseGlow 2s infinite;
     "
     alt="Electric Technocracy Pioneers Community"
   />
 </div>
+
+<style>
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 
+      0 0 20px rgba(0, 150, 255, 0.7),
+      0 0 40px rgba(0, 150, 255, 0.5),
+      0 0 60px rgba(0, 150, 255, 0.3);
+  }
+  50% {
+    box-shadow: 
+      0 0 40px rgba(0, 200, 255, 1),
+      0 0 80px rgba(0, 200, 255, 0.9),
+      0 0 120px rgba(0, 200, 255, 0.7);
+  }
+  100% {
+    box-shadow: 
+      0 0 20px rgba(0, 150, 255, 0.7),
+      0 0 40px rgba(0, 150, 255, 0.5),
+      0 0 60px rgba(0, 150, 255, 0.3);
+  }
+}
+</style>
 ---
 
 ## 📑 Navigation & Quick Links
