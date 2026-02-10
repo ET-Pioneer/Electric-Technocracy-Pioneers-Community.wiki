@@ -83,7 +83,15 @@ The **International Treaty Law WIKI** is the scholarly encyclopedia for the Juri
 
 ## 🔬 Scientific Research & Community
 
-[![ET Pioneers Community](https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/et_community.png)](https://community.xo.je)
+<div align="center">
+  <a href="https://community.xo.je">
+    <img 
+      src="https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/et_community.png"
+      width="300"
+      alt="ET Pioneers Community"
+    />
+  </a>
+</div>
 
 The community focuses on **Legal Engineering**, **Future Governance**, and **Post-Scarcity Economics**. We publish working papers and preprints on Zenodo and GitHub to ensure that the transition to an AI-driven society is transparent, legally sound, and beneficial for all humanity.
 
