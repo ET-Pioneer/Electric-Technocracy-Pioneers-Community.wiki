@@ -1,6 +1,7 @@
 ## 🔍 Special Search
 - [Search](https://cse.google.com/cse?cx=86021a982e3a14848#gsc.tab=0)
 - [One World Wiki Search](https://github.com/MrAnonymousNWO/One_World/wiki)
+- [Electric Technocracy Wiki Search]([Electric Technocracy Wiki Search](https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/wiki?query=)
 ---
 
 # 📘 Electric Technocracy Wiki
