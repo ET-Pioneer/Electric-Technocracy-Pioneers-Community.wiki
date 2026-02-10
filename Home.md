@@ -1,17 +1,9 @@
 # 🌐 Electric Technocracy Pioneers Community Headquarter
 
-<div align="center">
+<div align="center" style="width:250px; height:250px; border-radius:50%; overflow:hidden;">
   <img 
     src="https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/et-pioneers.png"
     width="250"
-    style="
-      border-radius: 50%;
-      overflow: hidden;
-      box-shadow:
-        0 0 40px rgba(0, 255, 255, 1),
-        0 0 80px rgba(255, 0, 255, 0.9),
-        0 0 140px rgba(0, 255, 255, 0.8);
-    "
     alt="Electric Technocracy Pioneers Community"
   />
 </div>
