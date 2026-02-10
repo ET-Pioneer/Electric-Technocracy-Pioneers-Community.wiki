@@ -1,7 +1,16 @@
 # 🌐 Electric Technocracy Pioneers Community Headquarter
 
-![Electric Technocracy Pioneers Community](https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/et-pioneers.png)
-
+<div align="center">
+  <img 
+    src="https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/et-pioneers.png"
+    width="250"
+    style="
+      border-radius: 50%;
+      box-shadow: 0 0 25px rgba(0, 200, 255, 0.8);
+    "
+    alt="Electric Technocracy Pioneers Community"
+  />
+</div>
 ---
 
 ## 📑 Navigation & Quick Links
