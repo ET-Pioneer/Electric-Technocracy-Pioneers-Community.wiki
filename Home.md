@@ -6,31 +6,31 @@
     width="250"
     style="
       border-radius: 50%;
-      animation: pulseGlow 2s infinite;
+      animation: cyberpunkGlow 2.5s infinite ease-in-out;
     "
     alt="Electric Technocracy Pioneers Community"
   />
 </div>
 
 <style>
-@keyframes pulseGlow {
+@keyframes cyberpunkGlow {
   0% {
-    box-shadow: 
-      0 0 20px rgba(0, 150, 255, 0.7),
-      0 0 40px rgba(0, 150, 255, 0.5),
-      0 0 60px rgba(0, 150, 255, 0.3);
+    box-shadow:
+      0 0 25px rgba(0, 255, 255, 0.7),
+      0 0 50px rgba(0, 255, 255, 0.5),
+      0 0 80px rgba(255, 0, 255, 0.3);
   }
   50% {
-    box-shadow: 
-      0 0 40px rgba(0, 200, 255, 1),
-      0 0 80px rgba(0, 200, 255, 0.9),
-      0 0 120px rgba(0, 200, 255, 0.7);
+    box-shadow:
+      0 0 40px rgba(255, 0, 255, 1),
+      0 0 80px rgba(255, 0, 255, 0.9),
+      0 0 140px rgba(0, 255, 255, 0.7);
   }
   100% {
-    box-shadow: 
-      0 0 20px rgba(0, 150, 255, 0.7),
-      0 0 40px rgba(0, 150, 255, 0.5),
-      0 0 60px rgba(0, 150, 255, 0.3);
+    box-shadow:
+      0 0 25px rgba(0, 255, 255, 0.7),
+      0 0 50px rgba(0, 255, 255, 0.5),
+      0 0 80px rgba(255, 0, 255, 0.3);
   }
 }
 </style>
