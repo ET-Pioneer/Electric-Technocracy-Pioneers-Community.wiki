@@ -1,4 +1,4 @@
-# EElectric Technocracy
+# Electric Technocracy
 (also referred to as **Electronic Paradise** or **Algorithmic Direct Democracy**) is a theoretical post-national governance framework designed to facilitate the transition of human civilization into the era of [Technological Singularity](https://en.wikipedia.org/wiki/Technological_singularity). 
 
 The model proposes the total replacement of traditional nation-states, professional politicians, and partisan politics with a unified global administration managed by **Artificial Superintelligence (ASI)** and governed through **Direct Digital Democracy (DDD)**. Its primary objective is the management of a post-scarcity economy characterized by the abolition of human taxation and the implementation of a machine-driven Universal Basic Income (UBI).
