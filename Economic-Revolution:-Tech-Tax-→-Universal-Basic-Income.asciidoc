@@ -1,13 +1,4 @@
 = In the Electric Technocracy, humanity will be freed from taxes
-:doctype: article
-:icons: font
-:source-highlighter: rouge
-:lang: en
-:revdate: 2026-02-08
-:toc:
-:toclevels: 3
-:sectnums:
-:sectanchors:
 
 == Economic Revolution: Tech Tax → Universal Basic Income
 
@@ -293,181 +284,534 @@ The author waives all rights to the fullest extent permitted by law.
 
 2026 — No copyright.
 
-= Categorized Links in AsciiDoc Format
+```markdown
+# In the Electric Technocracy, Humanity Will Be Freed from Taxes
 
-:icons: font
-:toc: left
-:toclevels: 3
-:sectnums:
-:sectanchors:
+**Document type:** article  
+**Language:** en  
+**Revision date:** 2026-02-08  
+**Table of Contents:** Yes (3 levels)  
+**Section numbers and anchors:** Enabled  
 
-== Introduction
+---
 
-This document organizes the provided links into thematic categories for easy navigation. Each category includes a brief description, followed by a list of links with labels. Links are grouped logically, with mirrors or related items noted. Explore the resources related to World Succession Deed (WSD), Electric Technocracy, micronations, and more.
+## Economic Revolution: Tech Tax → Universal Basic Income
 
-== Main Websites and Projects
+Electric Technocracy introduces an economic framework in which automated productivity becomes the primary source of social wealth.  
+A global Tech Tax converts machine-generated value into **Universal Basic Income (UBI)**, transforming economic security from employment-dependent income into a technological dividend shared by all humanity.
 
-Core sites and portals for the World Succession Deed, Electric Technocracy, and related initiatives.
+This represents a structural shift from labor-based economies toward automation-funded prosperity.
 
-* *World Succession Deed (WSD) Main Site*: https://world.rf.gd - Primary hub for WSD 1400/98.
-* *World Sold English Version*: https://worldsold.wixsite.com/world-sold/en - English mirror of the World Sold project.
-* *Global Legal Succession Archive*: https://global-archive.rf.gd - Repository for legal treaties and succession documents.
-* *Global Archive Mirror*: https://worldsold.wixsite.com/global-archive - Alternative access to the global archive.
-* *Electric Technocracy Site*: https://ep.ct.ws - Dedicated to Electric Technocracy concepts.
-* *Electric Technocracy Mirror*: https://worldsold.wixsite.com/electric-technocracy - Mirror site for Electric Technocracy.
-* *WSD Navigator*: https://navi.page.gd - Tool for navigating WSD 1400/98.
-* *Navigator Mirror*: https://worldsold.wixsite.com/navigator - Mirror for the WSD navigator.
-* *WSD International Site*: https://worldsold.wixsite.com/international - International aspects of WSD.
-* *Start Page WSD & Electric Paradise*: https://paradise.gt.tc - Entry point for WSD and Electric Paradise.
+---
 
-== Archives and Legal Documents
+## UBI Calculation Formula
 
-Resources for treaties, archives, and legal singularities.
+**UBI Formula**
 
-* *International Treaty Law WIKI (Legal Singularity Wiki)*: https://wiki.free.nf/ - Comprehensive wiki on treaty law.
-* *Juridical Singularity Page*: https://wiki.free.nf/index.php/Juridical_Singularity - Discussion on legal singularity alongside technological advancements.
-* *German Federal Archives Treaty*: https://archive.org/details/turenne_kaserne_vertrag_1400_98_06_10_1998_nato_brd_nl_vn_itu_hns - Original international law treaty document.
-* *Encyclopedia.Pub Article - Electric Technocracy*: https://encyclopedia.pub/entry/59380 - Reinventing democracy via technology.
-* *Encyclopedia.Pub Article - Treaty Chains*: https://encyclopedia.pub/entry/59410 - Chains in national and international law.
-* *Encyclopedia.Pub Article - Third-Party Custody*: https://encyclopedia.pub/entry/59414 - Custody of national and international agreements.
-* *Treaty Online Viewer*: https://mranonymousnwo.github.io/One_World/ - Interactive viewer for treaties.
-* *Document Backup Google Drive*: https://drive.google.com/drive/folders/1aq6KJnGlzD7ZieVDD5wTHbE_2hfoi2pw - Google Drive backup of key documents.
-* *Document Backup Mega.nz Drive*: https://mega.nz/folder/0qN23TzB#6EFkueLyOaZEWD4aLNk1fQ - Mega.nz backup for documents.
+```
+UBI_t = (α · P_m) / N_h
+```
 
-== Media and Content
+| Symbol | Meaning |
+|---------|----------|
+| **α** | Tech Tax Rate |
+| **P_m** | Machine Productivity |
+| **N_h** | Human Population |
 
-Platforms for podcasts, videos, eBooks, and multimedia.
+Where:
 
-* *eBooks & Free PDFs*: https://4u.free.nf - Downloadable eBooks and PDFs.
-* *YouTube Channel*: https://videos.xo.je - Main YouTube channel.
-* *YouTube Channel Mirror*: https://www.youtube.com/@Staatensukzessionsurkunde-1400 - Alternative YouTube access.
-* *Podcast Show*: https://nwo.likesyou.org - General podcast platform.
-* *Spotify Podcast*: https://creators.spotify.com/pod/show/world-succession-deed - Spotify for World Succession Deed.
-* *Apple Podcast*: https://podcasts.apple.com/de/podcast/world-sold-world-succession-deed-1400-98-http-world/id1786462631 - Apple Podcasts edition.
-* *PCloud Music Vault*: https://u.pcloud.link/publink/show?code=0Z8jWC5Z9eG2iGcELwJdrikBBCArhzNjeu0V - Music file storage.
-* *PCloud Videos Vault*: https://e.pcloud.link/publink/show?code=kZyS7NZxAFQ4DPUaCJu9EhLjkXixYefdXO7 - Video file storage.
-* *PCloud Podcast Vault*: https://e.pcloud.link/publink/show?code=0Zhu7NZOByIyjsD1WbWNhaDlHUvCQBAXjF7 - Podcast file storage.
+- Machine productivity includes automated production, AI-driven services, and robotic logistics.  
+- Taxation is levied on automated output rather than human wages.  
+- Distribution occurs equally among all participants.  
 
-== Videos and Explainers
+> **Note:**  
+> UBI increases automatically with technological productivity rather than political negotiation.
 
-Educational videos on UBI, micronations, and state-building.
+---
 
-* *YouTube Explainer Video UBI*: https://youtu.be/cbyME1y4m4o - Universal Basic Income explanation.
-* *Podcast Episode UBI*: https://open.spotify.com/episode/1oTeGrNnXazJmkBdyH0Uhz - UBI podcast episode.
-* *Video: Dream Your Own State*: https://youtu.be/zGXLeYJsAtc - Dreaming states into existence.
-* *Video: How to Start Your Own Country*: https://youtu.be/KTL6imKT3_w - Guide to founding a country safely.
-* *Video: Flags, Laws, and No Man’s Land*: https://youtu.be/ToPHDtEA-JI - Modern microstate anatomy.
-* *Video: DIY Micronation Sovereignty*: https://youtu.be/WsJetlIjF5Q - Step-by-step independence declaration.
-* *Video: Your Nation in 30 Days*: https://youtu.be/JSk13GnVMdU - Quick nation-building guide.
+## Economic Flow
 
-== Chats and AI Interactions
+💡 **Machine Output** → ➡️ **Tech Tax (α)** → 🏛️ **Global Digital Treasury** → 💰 **Universal Dividend Protocol**
 
-Interactive AI chats for discussions and support.
+Machine productivity generates value →  
+a small automated tax is applied →  
+collected in transparent digital infrastructure →  
+distributed equally to all humans.
 
-* *NotebookLM Chat WSD*: https://chat-wsd.rf.gd - Chat focused on World Succession Deed.
-* *NotebookLM Chat Electronic Paradise*: https://chat-et.rf.gd - Chat on Electronic Paradise.
-* *NotebookLM Chat Nation Building*: https://chat-kb.rf.gd - Nation-building discussions.
-* *NotebookLM Blacksite Berlin AI Chat*: https://notebooklm.google.com/notebook/50392ebe-71ad-45fa-8301-362415be9890?authuser=1 - AI chat on Berlin blacksite.
-* *Tabellion Doerfert Scandal NotebookLM Chat*: https://notebooklm.google.com/notebook/f422a75d-6b67-412d-b87a-26a8d5c653d9?authuser=1 - Chat on the Tabellion scandal.
+> **Important:**  
+> The economic burden shifts from humans to automated systems.
 
-== Micronations and Nation Building
+---
 
-Guides and stories for creating micronations.
+## Key Metrics
 
-* *Micronation Site*: https://micro.page.gd - General micronation resources.
-* *Micronation Storybook*: https://g.co/gemini/share/9fe07106afff - "The Slactivist's Guide to Saving a Forest".
-* *Found Your Own State*: https://micronation.page.gd - Practical guide to state founding.
-* *The Buyer's Memoir*: https://ab.page.gd - Journey to unwitting sovereignty.
+| Metric | Meaning |
+|---------|----------|
+| **Low Single-Digit Tech Tax Rates** | Small taxation rates may fund UBI due to automation scale. |
+| **Rising Automation Share of GDP** | Machine-generated productivity grows faster than human labor output. |
+| **High Scalability** | Economic output increases with automation capacity. |
+| **Inflation Moderation Potential** | Productivity expansion may counter inflationary pressures. |
 
-== Blogs and Posts
+---
 
-Articles and blog entries in English and German.
+## Expanded Analysis
 
-* *Blacksite Blog*: https://blacksite.iblogger.org - Blog on blacksite topics.
-* *Blogpost: UBI and Electronic Technocracy (English)*: https://worldsold.wixsite.com/electric-technocracy/post/ubi-unconditional-basic-income-electronic-technocracy - UBI in technocracy.
-* *Blogpost: BGE and Elektronische Technokratie (German)*: https://worldsold.wixsite.com/electric-technocracy/de/post/bge-bedingungsloses-grundeinkommen-elektronische-technokratie - German version on basic income.
-* *Blogpost: Now or Never - Found Your Own State (English)*: https://worldsold.wixsite.com/world-sold/en/post/ai-chat-now-or-never-establish-your-own-state - AI-supported state founding.
-* *Blogpost: Jetzt oder nie - Deinen eigenen Staat gründen (German)*: https://worldsold.wixsite.com/world-sold/post/deinen-eigenen-staat-gruenden-souveraenität-mit-ki-chat-begleitung - German guide to state founding.
+### 1. Why Tech Tax Replaces Human Taxation
 
-== Universal Basic Income (UBI)
+Several structural changes weaken labor-based taxation:
 
-Dedicated UBI resources.
+- Automation reduces dependence on human labor.  
+- Productivity increasingly comes from machines.  
+- Income taxation becomes less effective.  
+- Corporate and machine productivity become the primary taxable base.  
 
-* *UBI Main Site*: https://ubi.gt.tc - Universal Basic Income portal.
-* *UBI Storybook*: https://g.co/gemini/share/4a457895642b - "Wishmaster and the Paradise of Machines".
+Taxation shifts from labor extraction toward automation contribution.
 
-== Social Media
+> **Note:**  
+> The goal is to reduce economic pressure on human participation while preserving public funding capacity.
 
-Profiles and groups on various platforms.
+---
 
-* *Facebook World Sold*: https://www.facebook.com/share/1ER7GbN7kM/ - World Sold page.
-* *Facebook Electric Technocracy*: https://www.facebook.com/share/1DEMSyrrAt/ - Electric Technocracy page.
-* *Facebook Humans & Machines Unite*: https://www.facebook.com/groups/528455169898378/ - Group for unity.
-* *Facebook Profile*: https://www.facebook.com/share/1CZ2JE3Sjb/ - Main profile.
-* *X (Twitter) - Cassandra Complex / WW3 Precognition*: https://x.com/WW3Precognition - Precognition account.
-* *X (Twitter) List for Cassandra*: https://x.com/i/lists/1890805076249182663?t=Ha_ioLR_itUriLE_7WdZMg&s=09 - Associated list.
-* *X (Twitter) - Welt verkauft offiziell*: https://x.com/NWO_BOOKS - Official world sold account.
-* *X (Twitter) List for Welt verkauft*: https://x.com/i/lists/1880937835307425922?t=1TaGjr6ExIAK0QYFePTV8g&s=09 - List for the account.
-* *X (Twitter) - NWO Support*: https://x.com/NWO_Support - NWO support account.
-* *X (Twitter) List for NWO Support*: https://x.com/i/lists/1952924134679150999 - Support list.
-* *X (Twitter) - Electric Technocracy Sound Collective*: https://x.com/Electrocozy - Sound collective account.
+### 2. Why UBI Functions as a Technological Dividend
 
-== Communities and Repositories
+Under automation-driven economies:
 
-Community hubs and code repositories.
+- Wealth generation decouples from employment.  
+- Income security can be maintained independent of jobs.  
+- Citizens share in collective technological productivity.  
+- Social stability increases as economic precarity declines.  
 
-* *Electric Technocracy Pioneers Community*: https://community.xo.je - Main community site.
-* *Zenodo Community*: https://zenodo.org/communities/electric-technocracy - Zenodo for Electric Technocracy.
-* *Zenodo DOI - The Next Civilization*: https://doi.org/10.5281/zenodo.18073084 - Why Electric Technocracy matters.
-* *Zenodo DOI - Foundations of Electric Technocracy*: https://doi.org/10.5281/zenodo.18028339 - Core foundations.
-* *Zenodo DOI - The Rise of the Electric Technocracy*: https://doi.org/10.5281/zenodo.18012036 - Post-scarcity governance.
-* *Zenodo DOI - Drittverwahrung von Verträgen*: https://doi.org/10.5281/zenodo.18216674 - Third-party custody (German).
-* *Zenodo DOI - Legal Singularity*: https://doi.org/10.5281/zenodo.18505843 - In international law.
-* *GitHub Page Pioneers Community*: https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/ - GitHub-hosted community page.
-* *GitHub Repository*: https://repository.ct.ws - Main repo.
-* *GitHub WIKI*: https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/wiki - Community wiki.
+UBI transitions from welfare policy toward the **infrastructure of participation**.
 
-== GitHub PDF Resources
+---
 
-PDF documents hosted on GitHub.
+### 3. Monetary Stability and Productive Capacity
 
-* *GitHub PDF - Electric Technocracy Governance*: https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/Electric_Technocracy.pdf - Visionary AI system.
-* *GitHub PDF - Kaufvertrag Urkundenrolle 1400/98*: https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/English_turenne_barracks_treaty_1400_98_06_10_1998_nato_brd_nl.PDF - WSD treaty.
-* *GitHub PDF - Micronations Made Easy*: https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/Micronation_Made_Easy.pdf - Simple micronation guide.
-* *GitHub PDF - Starting a State for Dummies*: https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/State_Founding_for_Dummies_How_to_Start_Your_Own_Country.pdf - Beginner state founding.
-* *GitHub PDF - Trillions for the Future*: https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/Trillions%20for%20the%20Future-AI%2C%20Power%2C%20and%20Post-Scarcity%20-%20Electric%20Technocracy.pdf - Path to ASI.
-* *GitHub PDF - UBI and Electric Technocracy*: https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/UBI%20Universal%20Basic%20Income%20And%20The%20Electric%20Technocracy.pdf - UBI integration.
-* *GitHub PDF - UBI and Future of Humanity*: https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/UBI%20and%20the%20Future%20of%20Humanity%20%E2%80%93%20From%20Work%20to%20Electric%20Technocracy.pdf - Tax-free humans.
-* *GitHub PDF - World Succession Deed Explained*: https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/World-Sold-Non-fiction-Succession-Deed.pdf - Global succession.
-* *GitHub PDF - World Sold: The WSD 1400 Treaty*: https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/World_Sold_State_succession_deed_1400.pdf - Treaty details.
+Inflation risk relates to supply constraints and monetary expansion.
 
-== Music and Protest Content
+Automation-driven production:
 
-Anti-war and protest music resources.
+- Expands goods and service supply.  
+- Reduces marginal production costs.  
+- Increases economic efficiency.  
+- Can counter inflation pressures if supply expands with demand.  
 
-* *Spotify Artist - Electric Technocracy Sound Collective*: https://open.spotify.com/artist/4y6vveUrD0JDdymjTUWTx3?si=1-UAvXfkSLG0dofoYeKhqQ - Artist page.
-* *Spotify DJ Playlist*: https://open.spotify.com/playlist/6gaGFsnID15ZbtbORp3uRg?si=oePYMsn7RhWGfq4XFTEUZg - Curated playlist.
-* *SoundCloud - Cassandra Cries*: https://listen.free.nf - AI music vs WWIII.
-* *Anti-War Music Site*: https://music.page.gd - Promoting anti-war tunes.
+Currency stability increasingly depends on productive capacity rather than labor markets.
 
-== Support and Donations
+---
 
-Ways to support the mission.
+### 4. Role of the Global Digital Treasury
 
-* *Support Mission*: https://donate.gt.tc - Donation portal.
-* *Support Shop*: https://nwo.page.gd - NWO-themed shop.
-* *Support Store*: https://merch.page.gd - Merchandise store.
+A digital treasury enables:
 
-== Corruption and Scandals
+- Transparent collection and distribution mechanisms.  
+- Automatic rule-based allocation.  
+- Reduced corruption risks.  
+- Cross-border economic harmonization.  
 
-Exposés on scandals and corruption.
+Smart contracts and auditable ledgers enable trust in economic flows.
 
-* *Turenne-Barracks Corruption Blog*: https://turenne-barracks.blogspot.com/2025/12/tasc-tabellion-doerfert-wohnpark-scam.html?m=1 - Tabellion and TASC scandal.
+---
 
-== Other Resources
+### 5. Transition from Labor Economy to Automation Economy
 
-Miscellaneous tools and references.
+Historical economic models rely on:
 
-* *Specialized Search Engine GSE*: https://cse.google.com/cse?cx=86021a982e3a14848 - Custom search engine.
-* *Wikipedia Kreuzbergkaserne (German)*: https://de.m.wikipedia.org/wiki/Kreuzbergkaserne_Zweibr%C3%BCcken - German wiki page.
-* *Wikipedia Kreuzbergkaserne (English)*: https://en.wikipedia.org/wiki/Kreuzbergkaserne_Zweibr%C3%BCcken - English wiki page.
+- Human labor as production input.  
+- Employment as income source.  
+- Work as identity and social role.  
+
+Automation changes this structure:
+
+- Machines perform routine and complex tasks.  
+- Human labor shifts toward creativity, care, and innovation.  
+- Income becomes decoupled from employment necessity.  
+
+Economic participation becomes voluntary rather than compulsory.
+
+---
+
+### 6. Effects on Labor Markets
+
+Automation alters labor markets:
+
+- Routine jobs decline.  
+- Creative and social roles expand.  
+- Education shifts toward adaptability and innovation.  
+- Lifelong learning becomes standard.  
+
+Employment transforms rather than disappears.
+
+---
+
+### 7. Inequality Mitigation
+
+Without redistribution:
+
+- Automation wealth concentrates among capital owners.  
+- Social inequality increases.  
+- Political instability grows.  
+
+UBI mechanisms distribute automation gains broadly, reducing systemic inequality risks.
+
+---
+
+### 8. Incentives and Productivity
+
+Critics argue UBI reduces incentives.
+
+However:
+
+- Many human activities are non-monetary.  
+- Creativity and innovation often arise outside wage labor.  
+- Security can increase entrepreneurial risk-taking.  
+- Automation already performs most productivity work.  
+
+Economic contribution becomes diversified beyond wage labor.
+
+---
+
+### 9. Global Economic Stabilization
+
+A universal dividend may:
+
+- Stabilize consumption levels.  
+- Reduce economic shocks.  
+- Lower poverty-related instability.  
+- Support long-term economic planning.  
+
+Economic cycles become less volatile.
+
+---
+
+### 10. Post-Scarcity Trajectory
+
+Automation combined with energy abundance may:
+
+- Lower production costs dramatically.  
+- Reduce scarcity of essential goods.  
+- Enable universal access to basic needs.  
+- Shift economic focus toward quality and sustainability.  
+
+Abundance management becomes a governance challenge rather than a production challenge.
+
+---
+
+## Summary Table
+
+| Mechanism | Function | Economic Effect |
+|------------|-----------|----------------|
+| **Tech Tax** | Automation contribution | Funds social dividend |
+| **Global Treasury** | Automated allocation | Transparent distribution |
+| **UBI** | Universal income | Economic security |
+| **Automation** | Productivity expansion | Reduced scarcity |
+| **Smart Contracts** | Execution integrity | Trust in distribution |
+
+---
+
+## Strategic Outlook
+
+As automation expands:
+
+- Labor-based taxation declines.  
+- Productivity concentrates in machines.  
+- Economic security decouples from employment.  
+- Governance must adapt revenue mechanisms.  
+
+Economic systems transition from labor extraction toward **technological dividend distribution**.
+
+---
+
+## Citation
+
+Zenodo DOI: [10.5281/zenodo.18012036](https://doi.org/10.5281/zenodo.18012036)
+
+---
+
+## License
+
+This work is dedicated to the public domain.  
+**Public Domain – CC0 1.0 Universal**  
+
+The author waives all rights to the fullest extent permitted by law.  
+
+**2026 — No copyright.**
+
+# World Succession Deed (WSD) & Electric Technocracy – Complete Resource Hub
+
+## 🌐 World Succession Deed (WSD) 1400/98 – Core Websites
+**World Succession Deed 1400/98 – Global Sovereignty & World Sale Documentation**  
+https://world.rf.gd  
+https://worldsold.wixsite.com/world-sold/en
+
+**Global Legal Succession Archive – International Treaties & Law Repository**  
+https://global-archive.rf.gd  
+https://worldsold.wixsite.com/global-archive
+
+**WSD International – Worldwide Perspective on State Succession**  
+https://worldsold.wixsite.com/international
+
+**WSD Navigator 1400/98 – Fast Access & Navigation Hub**  
+https://navi.page.gd  
+https://worldsold.wixsite.com/navigator
+
+## ⚡ Electric Technocracy – Core Vision & Platforms
+**Electric Technocracy – AI Governance for Post-Scarcity Society**  
+https://ep.ct.ws  
+https://worldsold.wixsite.com/electric-technocracy
+
+**Electric Paradise & WSD Start Page – Central Gateway**  
+https://paradise.gt.tc
+
+**Electric Technocracy – Governance Model for the Post-Scarcity Era**  
+https://ilaw-singularity.blogspot.com/2026/02/electric-technocracy-governance-for.html
+
+## 🕳️ Juridical & Legal Singularity Resources
+**Juridical Singularity – Legal Foundation Required for Technological Singularity**  
+https://wiki.free.nf/index.php/Juridical_Singularity
+
+**International Treaty Law Wiki – Legal Singularity Knowledge Base**  
+https://wiki.free.nf/
+
+**Technological Singularity Needs a Legal Singularity – Key Argument**  
+https://ilaw-singularity.blogspot.com/2026/02/technological-singularity-needs-legal.html
+
+**The Law Architecture of the End – Final Legal Paradigm Shift**  
+https://mrsilawsingularity.substack.com/p/the-law-architecture-of-the-end
+
+## 🪢 Communities & Collaborative Hubs
+**Electric Technocracy Pioneers Community – Visionary Network & Discussions**  
+https://community.xo.je  
+https://zenodo.org/communities/electric-technocracy
+
+**Electric Technocracy Pioneers Tumblr Community**  
+https://www.tumblr.com/juridical-singularity
+
+**New International Treaty Law Community – Scholarly Global Legal Thought**  
+https://www.tumblr.com/communities/international-law-community
+
+## 💡 GitHub & Open-Source Ecosystem
+**Electric Technocracy Pioneers GitHub Landing Page**  
+https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/
+
+**Electric Technocracy Pioneers GitHub Repository**  
+https://repository.ct.ws
+
+**Electric Technocracy Pioneers Community Wiki**  
+https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/wiki
+
+**One World Archive Vault & PDF Viewer**  
+https://mranonymousnwo.github.io/One_World/
+
+**One World GitHub Repository Vault**  
+https://github.com/MrAnonymousNWO/One_World/
+
+**One World GitHub Wiki**  
+https://github.com/MrAnonymousNWO/One_World/wiki
+
+## 📑 Core PDFs & Foundational Documents (GitHub Vault)
+**Electric Technocracy – Visionary AI Governance System PDF**  
+https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/Electric_Technocracy.pdf
+
+**World Succession Deed 1400/98 – Original Treaty Purchase Document**  
+https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/English_turenne_barracks_treaty_1400_98_06_10_1998_nato_brd_nl.PDF
+
+**World Succession Deed – Global Succession Explained**  
+https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/World-Sold-Non-fiction-Succession-Deed.pdf
+
+**World Sold – The WSD 1400 Treaty Explained**  
+https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/World_Sold_State_succession_deed_1400.pdf
+
+**Micronations Made Easy – Practical Guide PDF**  
+https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/Micronation_Made_Easy.pdf
+
+**Starting a State for Dummies – How to Start Your Own Country**  
+https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/State_Founding_for_Dummies_How_to_Start_Your_Own_Country.pdf
+
+**Trillions for the Future – Path to ASI & Technological Singularity**  
+https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/Trillions%20for%20the%20Future-AI%2C%20Power%2C%20and%20Post-Scarcity%20-%20Electric%20Technocracy.pdf
+
+**Universal Basic Income and the Electric Technocracy**  
+https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/UBI%20Universal%20Basic%20Income%20And%20The%20Electric%20Technocracy.pdf
+
+**Unconditional Basic Income, Tech Tax & World Without Nation States**  
+https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/4fe4bdf1b29b7534ca69b04fd1a993ce344d7682/pdf/english/UBI%20and%20the%20Future%20of%20Humanity%20%E2%80%93%20From%20Work%20to%20Electric%20Technocracy.pdf
+
+## 📚 Scientific & Encyclopedia Articles
+**Encyclopedia.pub – Juridical Singularity: Law’s Point of No Return**  
+https://encyclopedia.pub/entry/59508
+
+**Encyclopedia.pub – Electric Technocracy Reinventing Democracy**  
+https://encyclopedia.pub/entry/59380
+
+**Encyclopedia.pub – Treaty Chains in National & International Law**  
+https://encyclopedia.pub/entry/59410
+
+**Encyclopedia.pub – Third-Party Custody of Agreements**  
+https://encyclopedia.pub/entry/59414
+
+## 🔍 Search Tools & Engines
+**Unified Search Engine – Electric Technocracy Community**  
+https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/search#gsc.tab=0
+
+**Specialized Google Custom Search Engine (GSE)**  
+https://cse.google.com/cse?cx=86021a982e3a14848
+
+## 🏰 Historical Background & Archives
+**Kreuzbergkaserne Zweibrücken – German Wikipedia**  
+https://de.m.wikipedia.org/wiki/Kreuzbergkaserne_Zweibr%C3%BCcken
+
+**Kreuzbergkaserne Zweibrücken – English Wikipedia**  
+https://en.wikipedia.org/wiki/Kreuzbergkaserne_Zweibrücken
+
+**German Federal Archives – Original Treaty Publication**  
+https://archive.org/details/turenne_kaserne_vertrag_1400_98_06_10_1998_nato_brd_nl_vn_itu_hns
+
+## 🗣️ AI Chats & Interactive NotebookLM
+**NotebookLM Chat – World Succession Deed**  
+https://chat-wsd.rf.gd
+
+**NotebookLM Chat – Electronic Paradise**  
+https://chat-et.rf.gd
+
+**NotebookLM Chat – Nation Building**  
+https://chat-kb.rf.gd  
+https://micro.page.gd
+
+**NotebookLM Blacksite Berlin AI Chat**  
+https://notebooklm.google.com/notebook/50392ebe-71ad-45fa-8301-362415be9890?authuser=1
+
+**Blacksite Blog**  
+https://blacksite.iblogger.org
+
+## 🏝️ Micronations & Sovereignty Guides
+**Found Your Own State – Micronation Creation Guide**  
+https://micronation.page.gd
+
+**Micronation Storybook – Slactivist Forest Nation Guide**  
+https://g.co/gemini/share/9fe07106afff
+
+**The Buyer's Memoir – Journey to Unwitting Sovereignty**  
+https://ab.page.gd
+
+## 💱 Universal Basic Income (UBI) Section
+**Universal / Unconditional Basic Income – Central Resource Page**  
+https://ubi.gt.tc
+
+**UBI Storybook – Wishmaster and the Paradise of Machines**  
+https://g.co/gemini/share/4a457895642b
+
+**Blogpost – UBI & Electronic Technocracy (English)**  
+https://worldsold.wixsite.com/electric-technocracy/post/ubi-unconditional-basic-income-electronic-technocracy
+
+**Blogpost – BGE & Elektronische Technokratie (German)**  
+https://worldsold.wixsite.com/electric-technocracy/de/post/bge-bedingungsloses-grundeinkommen-elektronische-technokratie
+
+## 🎥 Media – YouTube, Podcasts & Videos
+**YouTube Channel – WSD & Electric Technocracy Explainers**  
+https://videos.xo.je  
+https://www.youtube.com/@Staatensukzessionsurkunde-1400
+
+**Podcast Show – World Succession Deed**  
+https://nwo.likesyou.org  
+https://creators.spotify.com/pod/show/world-succession-deed
+
+**Apple Podcasts – World Sold | WSD 1400/98**  
+https://podcasts.apple.com/de/podcast/world-sold-world-succession-deed-1400-98-http-world/id1786462631
+
+**YouTube – UBI Explainer Video**  
+https://youtu.be/cbyME1y4m4o
+
+**Spotify Podcast Episode – Universal Basic Income**  
+https://open.spotify.com/episode/1oTeGrNnXazJmkBdyH0Uhz
+
+**Dream Your Own State into Reality**  
+https://youtu.be/zGXLeYJsAtc
+
+**How to Start Your Own Country (Without Arrest)**  
+https://youtu.be/KTL6imKT3_w
+
+**Flags, Laws, No Man’s Land – Modern Microstate Explained**  
+https://youtu.be/ToPHDtEA-JI
+
+**DIY Micronation Sovereignty – Constitution & Instructions**  
+https://youtu.be/WsJetlIjF5Q
+
+**Your Nation in 30 Days – Complete Plan**  
+https://youtu.be/JSk13GnVMdU
+
+## 🪩 Sovereignty & AI-Supported State Founding Blogposts
+**Now or Never – Found Your Own State with AI Support**  
+https://worldsold.wixsite.com/world-sold/en/post/ai-chat-now-or-never-establish-your-own-state
+
+**Jetzt oder nie – Deinen eigenen Staat gründen mit KI**  
+https://worldsold.wixsite.com/world-sold/post/deinen-eigenen-staat-gruenden-souveraenität-mit-ki-chat-begleitung
+
+## 🪩 Social Media Presence
+**Facebook – World Sold**  
+https://www.facebook.com/share/1ER7GbN7kM/
+
+**Facebook – Electric Technocracy**  
+https://www.facebook.com/share/1DEMSyrrAt/
+
+**Facebook Group – Humans & Machines Unite**  
+https://www.facebook.com/groups/528455169898378/
+
+**Facebook Profile**  
+https://www.facebook.com/share/1CZ2JE3Sjb/
+
+**X/Twitter – Cassandra Complex / WW3 Precognition**  
+https://x.com/WW3Precognition  
+https://x.com/i/lists/1890805076249182663?t=Ha_ioLR_itUriLE_7WdZMg&s=09
+
+**X/Twitter – Welt verkauft offiziell**  
+https://x.com/NWO_BOOKS  
+https://x.com/i/lists/1880937835307425922?t=1TaGjr6ExIAK0QYFePTV8g&s=09
+
+**X/Twitter – NWO Support**  
+https://x.com/NWO_Support  
+https://x.com/i/lists/1952924134679150999
+
+**X/Twitter – Electric Technocracy Sound Collective**  
+https://x.com/Electrocozy
+
+## 🎵 Protest Music & Audio Vaults
+**Electric Technocracy Sound Collective – Spotify Artist**  
+https://open.spotify.com/artist/4y6vveUrD0JDdymjTUWTx3?si=1-UAvXfkSLG0dofoYeKhqQ
+
+**Spotify DJ Playlist – Electric Technocracy Sound Collective**  
+https://open.spotify.com/playlist/6gaGFsnID15ZbtbORp3uRg?si=oePYMsn7RhWGfq4XFTEUZg
+
+**Cassandra Cries – AI Music vs WWIII (SoundCloud)**  
+https://listen.free.nf
+
+**This is Anti-War Music**  
+https://music.page.gd
+
+**PCloud Music Vault**  
+https://u.pcloud.link/publink/show?code=0Z8jWC5Z9eG2iGcELwJdrikBBCArhzNjeu0V
+
+**PCloud Videos Vault**  
+https://e.pcloud.link/publink/show?code=kZyS7NZxAFQ4DPUaCJu9EhLjkXixYefdXO7
+
+**PCloud Podcast Vault**  
+https://e.pcloud.link/publink/show?code=0Zhu7NZOByIyjsD1WbWNhaDlHUvCQBAXjF7
+
+## 🎗️ Support & Funding Options
+**Support our Mission – Donation Link**  
+https://donate.gt.tc
+
+**Support Shop**  
+https://nwo.page.gd
+
+**Support Store – Merchandise**  
+https://merch.page.gd
+
+## 💸 Corruption & Scandal Documentation
+**Turenne-Barracks / TASC Bau AG Corruption Blog**  
+https://turenne-barracks.blogspot.com/2025/12/tasc-tabellion-doerfert-wohnpark-scam.html?m=1
+
+**Tabellion Doerfert Scandal – NotebookLM AI Chat**  
+https://notebooklm.google.com/notebook/f422a75d-6b67-412d-b87a-26a8d5c653d9?authuser=1
+
+World Succession Deed, WSD 1400/98, Electric Technocracy, Juridical Singularity, Legal Singularity, Post-Scarcity Governance, Universal Basic Income, Unconditional Basic Income, Technological Singularity, ASI Governance, Micronation Guide, Start Your Own Country, Turenne Barracks Treaty, Kreuzbergkaserne, Global Sovereignty, World Sale 1400, AI Governance, One World Archive, Electric Paradise, NATO Succession, International Treaties, Third-Party Custody, Zenodo Electric Technocracy, Micronations Made Easy, Post-National Society, KI Revolution, Welt verkauft, Protest Music, Direct Digital Democracy, Bedingungsloses Grundeinkommen
