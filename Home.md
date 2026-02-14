@@ -38,7 +38,15 @@ The platform hosts openly licensed documents, papers, wiki articles, encyclopedi
 
 ## ⚡ Electric Technocracy - A Visionary AI supported Direct Digital Democracy 
 
-[![Electric Technocracy Logo](https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/et-logo.jpg)](https://ep.ct.ws)
+<div align="center">
+  <a href="https://ep.ct.ws">
+    <img 
+      src="https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/et-logo.jpg"
+      width="300"
+      alt="Electric Technocracy Logo"
+    />
+  </a>
+</div>
 
 **Electric Technocracy (ET)** is the governance form that aligns with current and future technological development. It replaces traditional party politics with efficient, data-driven administration managed by Artificial Superintelligence (ASI).
 * **Direct Digital Democracy:** The population decides directly on proposals via secure online voting.
