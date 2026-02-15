@@ -41,7 +41,7 @@ The platform hosts openly licensed documents, papers, wiki articles, encyclopedi
 <div align="center">
   <a href="https://ep.ct.ws">
     <img 
-      src="https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/et-logo.jpg"
+      src="https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/207cd9abed63a6be7b681ad31213dad957d8563a/images/gif/etlogo.gif"
       width="300"
       alt="Electric Technocracy Logo"
     />
