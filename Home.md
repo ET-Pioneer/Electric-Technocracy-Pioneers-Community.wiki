@@ -78,7 +78,7 @@ The **Judicial Singularity** is the legal foundation of the Technological Singul
 <div align="center">
   <a href="https://wiki.free.nf/">
     <img 
-      src="https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/ilawsociallogo.jpg"
+      src="https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/b2dc47348d455edf0abe950488d1b38cc0f2416b/images/gif/itlwiki.gif"
       width="300"
       alt="International Treaty Law WIKI"
     />
