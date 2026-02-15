@@ -60,7 +60,7 @@ The platform hosts openly licensed documents, papers, wiki articles, encyclopedi
 <div align="center">
   <a href="https://world.rf.gd">
     <img 
-      src="https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/judicial_singularity.jpg"
+      src="https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/cb4e10e3b1829a50fff2eff7e77bbd6a0cc11dcc/images/gif/lawsingularity.gif"
       width="300"
       alt="Juridical Singularity"
     />
