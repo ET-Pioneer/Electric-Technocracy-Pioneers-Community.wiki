@@ -94,7 +94,7 @@ The **International Treaty Law WIKI** is the scholarly encyclopedia for the Juri
 <div align="center">
   <a href="https://community.xo.je">
     <img 
-      src="https://et-pioneer.github.io/Electric-Technocracy-Pioneers-Community/images/logo/et_community.png"
+      src="https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/blob/c3815f997b1dbc1b0262229799cd4c83c260854e/images/gif/etpclogo.gif"
       width="300"
       alt="ET Pioneers Community"
     />
